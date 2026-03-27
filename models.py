@@ -7,7 +7,7 @@ class points_Base(DeclarativeBase):
 
 #定义ORM类型PointTable
 class PointTable(points_Base):
-    __tablename__ = "points"
+    __tablename__ = "points2"
 
     id: Mapped[int] = mapped_column(primary_key=True)
     name: Mapped[str]
